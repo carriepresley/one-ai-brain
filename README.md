@@ -1,15 +1,16 @@
 # One AI Brain
 
-**Which AIs do you use?** ChatGPT, Claude, Grok, Gemini, Copilot, or several of them? Pick one to see how it connects.
+Keep the things your AI tools know about you in one private folder of plain-text files. Answer these three questions to choose your setup.
 
-[ChatGPT](CONNECTIONS.md#chatgpt) · [Claude](CONNECTIONS.md#claude) · [Grok](CONNECTIONS.md#grok) · [Gemini](CONNECTIONS.md#gemini) · [Copilot](CONNECTIONS.md#copilot)
+**Which AIs do you use?** ChatGPT, Claude, Grok, Gemini, Copilot, or several of them? There's a [connection guide for each one](CONNECTIONS.md#choose-your-ai) for when your folder is ready.
+
 
 **Where would you like to keep your notes?**
 
-- In the cloud with Google Drive, iCloud, Dropbox, OneDrive or a private GitHub repo?
-- Locally on your laptop, desktop or an always-on home computer?
+- [In the cloud](paths/cloud.md): Google Drive, iCloud, Dropbox, OneDrive or a private GitHub repo.
+- [On your computer](paths/local.md): a laptop, desktop or always-on home computer.
 
-**How technical are you?** Would you prefer basic files and folders, connecting apps, or using Git and the command line?
+**How technical are you?** Would you prefer basic files and folders, connecting apps, or using Git and the command line? [Match your comfort level to a setup](#step-1-create-your-folder).
 
 ## How would you like to get started?
 
@@ -21,7 +22,7 @@
 
 I'd tell ChatGPT something, then go tell Claude, then go tell Grok. I kept reintroducing myself like a bad first date.
 
-Now I keep my goals, preferences, projects and loose ends in one private folder called `brain`, and I own those files. I share the relevant notes with whichever AI I'm using.
+Now I keep my goals, preferences, projects and loose ends in one private folder called `brain`. The files are mine. I share the relevant notes with whichever AI I'm using.
 
 The files are Markdown (`.md`), which is plain text with simple formatting like headings and lists. You can edit them without knowing how to code.
 
@@ -35,7 +36,7 @@ The files are Markdown (`.md`), which is plain text with simple formatting like 
 
    > Summarize my current priorities, unfinished tasks, decisions and next steps from this conversation. Use Markdown. Stick to confirmed information. Leave out passwords, API keys, account numbers and ID numbers.
 
-4. Review the answer and save it as `OPEN.md` in your folder.
+4. Review the answer and save it as `OPEN.md` in your folder. See [how to edit the files](#how-to-edit-the-files).
 5. Paste the contents into your next chat and ask, “Given these notes, what should I work on next?”
 
 That's enough to start. You can add the other files whenever you need them.
@@ -111,8 +112,6 @@ You can also use this shorter version:
 | Copilot | Memory, personalization settings and saved chats |
 
 Those features depend on the app and account. An AI may only see the current chat and some saved context. Open important older conversations and run the prompt there too.
-
-Check for saved preferences, instructions, memories and project notes in each app.
 
 Save the answers separately in a private `exports` folder outside `brain`. Review them, then give your chosen AI the cleaned-up exports and the [merge prompt](PROMPTS.md#merge-your-exports).
 

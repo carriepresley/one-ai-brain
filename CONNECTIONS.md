@@ -1,5 +1,7 @@
 # Connecting your AI tools
 
+Haven't made your folder yet? [Start with Step 1](README.md#step-1-create-your-folder).
+
 You can use different methods for different AIs. Claude might read your folder directly while you paste notes into Grok.
 
 Available connections and editing permissions vary by app, account, plan and region. The options below are things to check in your own setup.
